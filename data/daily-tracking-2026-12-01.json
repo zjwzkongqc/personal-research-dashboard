@@ -1,13 +1,13 @@
 {
   "date": "2026-12-01",
-  "run_time": "2026-12-01 11:20:43 CST",
-  "run_clock": "11:20",
+  "run_time": "2026-12-01 11:25:58 CST",
+  "run_clock": "11:25",
   "companies": [
     {
       "name": "中芯国际",
       "codes": "688981 / 00981",
       "track": "晶圆代工、成熟制程、资本开支、国产替代、出口管制。",
-      "announcement": "中芯国际:港股公告:翌日披露报表｜2026-11-30 22:03:06:863",
+      "announcement": "中芯国际:港股公告:翌日披露报表｜2026-11-30 22:03:06:762",
       "follow": "继续跟踪 A/H 两地公告、产能利用率、毛利率和外部限制变化。",
       "announcement_link": "#ann-AN202611301832225343",
       "announcement_source": "页面内精排详情"
@@ -16,7 +16,7 @@
       "name": "东芯股份",
       "codes": "688110",
       "track": "SLC NAND、NOR、DRAM、小容量存储、库存和价格周期。",
-      "announcement": "东芯股份:关于向香港联合交易所有限公司递交H股发行并上市申请的公告｜2026-11-30 18:50:30:577",
+      "announcement": "东芯股份:关于向香港联合交易所有限公司递交H股发行并上市申请的公告｜2026-11-30 18:50:30:475",
       "follow": "观察存储价格、客户导入、产品结构和费用率变化。",
       "announcement_link": "#ann-AN202611301832219577",
       "announcement_source": "页面内精排详情"
@@ -25,7 +25,7 @@
       "name": "京东方A",
       "codes": "000725",
       "track": "LCD/OLED 面板价格、车载显示、IoT 创新业务和折旧压力。",
-      "announcement": "京东方Ａ:关于参与投资首都会展科技创新产业基金暨关联交易的公告｜2026-11-30 18:35:07:371",
+      "announcement": "京东方Ａ:关于参与投资首都会展科技创新产业基金暨关联交易的公告｜2026-11-30 18:35:07:353",
       "follow": "重点看面板价格修复、OLED 良率和下游补库持续性。",
       "announcement_link": "#ann-AN202611301832218994",
       "announcement_source": "页面内精排详情"
@@ -61,35 +61,35 @@
       "label": "中芯国际 A",
       "name": "中芯国际",
       "code": "688981",
-      "price": 130.93,
-      "pct": -3.5,
-      "change": -4.75,
-      "amount_yuan": 4033977988.0,
-      "turnover_display": "40.34 亿",
-      "main_net_yuan": -491770512.0,
-      "main_net_display": "-4.92 亿",
+      "price": 130.53,
+      "pct": -3.8,
+      "change": -5.15,
+      "amount_yuan": 4110212051.0,
+      "turnover_display": "41.10 亿",
+      "main_net_yuan": -502515760.0,
+      "main_net_display": "-5.03 亿",
       "high": 133.99,
       "low": 130.07,
       "open": 133.0,
       "prev_close": 135.68,
-      "quote_time": "2026-12-01 11:20:41"
+      "quote_time": "2026-12-01 11:25:56"
     },
     {
       "label": "东芯股份",
       "name": "东芯股份",
       "code": "688110",
-      "price": 51.03,
-      "pct": -0.7,
-      "change": -0.36,
-      "amount_yuan": 811979990.0,
-      "turnover_display": "8.12 亿",
-      "main_net_yuan": -20928092.0,
-      "main_net_display": "-2092.81 万",
+      "price": 50.86,
+      "pct": -1.03,
+      "change": -0.53,
+      "amount_yuan": 826517736.0,
+      "turnover_display": "8.27 亿",
+      "main_net_yuan": -21651867.0,
+      "main_net_display": "-2165.19 万",
       "high": 51.98,
       "low": 50.2,
       "open": 50.34,
       "prev_close": 51.39,
-      "quote_time": "2026-12-01 11:20:41"
+      "quote_time": "2026-12-01 11:25:56"
     },
     {
       "label": "京东方A",
@@ -98,15 +98,15 @@
       "price": 4.61,
       "pct": -3.15,
       "change": -0.15,
-      "amount_yuan": 2644637524.23,
-      "turnover_display": "26.45 亿",
-      "main_net_yuan": -434989312.0,
-      "main_net_display": "-4.35 亿",
+      "amount_yuan": 2706767853.23,
+      "turnover_display": "27.07 亿",
+      "main_net_yuan": -457926144.0,
+      "main_net_display": "-4.58 亿",
       "high": 4.7,
       "low": 4.61,
       "open": 4.7,
       "prev_close": 4.76,
-      "quote_time": "2026-12-01 11:20:42"
+      "quote_time": "2026-12-01 11:25:57"
     },
     {
       "label": "中兴通讯 A",
@@ -115,66 +115,66 @@
       "price": 27.84,
       "pct": -1.21,
       "change": -0.34,
-      "amount_yuan": 853970104.92,
-      "turnover_display": "8.54 亿",
-      "main_net_yuan": -73599959.0,
-      "main_net_display": "-7360.00 万",
+      "amount_yuan": 868455585.92,
+      "turnover_display": "8.68 亿",
+      "main_net_yuan": -74025631.0,
+      "main_net_display": "-7402.56 万",
       "high": 28.06,
       "low": 27.72,
       "open": 27.86,
       "prev_close": 28.18,
-      "quote_time": "2026-12-01 11:20:42"
+      "quote_time": "2026-12-01 11:25:57"
     },
     {
       "label": "联赢激光",
       "name": "联赢激光",
       "code": "688518",
-      "price": 21.94,
-      "pct": -1.39,
-      "change": -0.31,
-      "amount_yuan": 208375871.0,
-      "turnover_display": "2.08 亿",
-      "main_net_yuan": -22009423.0,
-      "main_net_display": "-2200.94 万",
+      "price": 21.89,
+      "pct": -1.62,
+      "change": -0.36,
+      "amount_yuan": 216256391.0,
+      "turnover_display": "2.16 亿",
+      "main_net_yuan": -22909105.0,
+      "main_net_display": "-2290.91 万",
       "high": 22.45,
-      "low": 21.86,
+      "low": 21.8,
       "open": 22.02,
       "prev_close": 22.25,
-      "quote_time": "2026-12-01 11:20:41"
+      "quote_time": "2026-12-01 11:25:56"
     },
     {
       "label": "中芯国际 H",
       "name": "中芯国际",
       "code": "00981",
-      "price": 54.75,
-      "pct": -1.71,
-      "change": -0.95,
-      "amount_yuan": 1835348160.0,
-      "turnover_display": "18.35 亿",
-      "main_net_yuan": -53754625.0,
-      "main_net_display": "-5375.46 万",
+      "price": 54.45,
+      "pct": -2.24,
+      "change": -1.25,
+      "amount_yuan": 1955627120.0,
+      "turnover_display": "19.56 亿",
+      "main_net_yuan": -98471250.0,
+      "main_net_display": "-9847.12 万",
       "high": 55.7,
       "low": 54.3,
       "open": 55.0,
       "prev_close": 55.7,
-      "quote_time": "2026-12-01 11:20:43"
+      "quote_time": "2026-12-01 11:25:58"
     },
     {
       "label": "中兴通讯 H",
       "name": "中兴通讯",
       "code": "00763",
-      "price": 18.68,
-      "pct": -1.94,
-      "change": -0.37,
-      "amount_yuan": 44696162.0,
-      "turnover_display": "4469.62 万",
+      "price": 18.66,
+      "pct": -2.05,
+      "change": -0.39,
+      "amount_yuan": 45614450.0,
+      "turnover_display": "4561.44 万",
       "main_net_yuan": 5474333.0,
       "main_net_display": "547.43 万",
       "high": 18.93,
-      "low": 18.67,
+      "low": 18.65,
       "open": 18.9,
       "prev_close": 19.05,
-      "quote_time": "2026-12-01 11:20:08"
+      "quote_time": "2026-12-01 11:25:55"
     }
   ],
   "announcements": [
@@ -183,7 +183,7 @@
       "code": "688981",
       "art_code": "AN202611301832225343",
       "title": "中芯国际:港股公告:翌日披露报表",
-      "display_time": "2026-11-30 22:03:06:863",
+      "display_time": "2026-11-30 22:03:06:762",
       "notice_date": "2026-12-01 00:00:00",
       "column_names": [
         "其他"
@@ -191,7 +191,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611301832225343",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796047386.863,
+      "sort_ts": 1796047386.762,
       "detail_anchor": "ann-AN202611301832225343",
       "detail_url": "#ann-AN202611301832225343",
       "detail_source": "页面内精排详情",
@@ -212,7 +212,7 @@
       "code": "688110",
       "art_code": "AN202611301832219577",
       "title": "东芯股份:关于向香港联合交易所有限公司递交H股发行并上市申请的公告",
-      "display_time": "2026-11-30 18:50:30:577",
+      "display_time": "2026-11-30 18:50:30:475",
       "notice_date": "2026-12-01 00:00:00",
       "column_names": [
         "其他"
@@ -220,7 +220,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611301832219577",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796035830.577,
+      "sort_ts": 1796035830.475,
       "detail_anchor": "ann-AN202611301832219577",
       "detail_url": "#ann-AN202611301832219577",
       "detail_source": "页面内精排详情",
@@ -241,7 +241,7 @@
       "code": "000725",
       "art_code": "AN202611301832218994",
       "title": "京东方Ａ:关于参与投资首都会展科技创新产业基金暨关联交易的公告",
-      "display_time": "2026-11-30 18:35:07:371",
+      "display_time": "2026-11-30 18:35:07:353",
       "notice_date": "2026-12-01 00:00:00",
       "column_names": [
         "投资设立公司",
@@ -250,7 +250,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611301832218994",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796034907.371,
+      "sort_ts": 1796034907.353,
       "detail_anchor": "ann-AN202611301832218994",
       "detail_url": "#ann-AN202611301832218994",
       "detail_source": "页面内精排详情",
@@ -271,7 +271,7 @@
       "code": "000725",
       "art_code": "AN202611301832218998",
       "title": "京东方Ａ:关于回购B股股份方案实施完毕暨回购实施结果的公告",
-      "display_time": "2026-11-30 18:35:07:371",
+      "display_time": "2026-11-30 18:35:07:315",
       "notice_date": "2026-12-01 00:00:00",
       "column_names": [
         "回购进展情况",
@@ -280,7 +280,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611301832218998",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796034907.371,
+      "sort_ts": 1796034907.315,
       "detail_anchor": "ann-AN202611301832218998",
       "detail_url": "#ann-AN202611301832218998",
       "detail_source": "页面内精排详情",
@@ -301,7 +301,7 @@
       "code": "000725",
       "art_code": "AN202611301832218983",
       "title": "京东方Ａ:第十一届董事会第二十二次会议决议公告",
-      "display_time": "2026-11-30 18:35:07:371",
+      "display_time": "2026-11-30 18:35:07:286",
       "notice_date": "2026-12-01 00:00:00",
       "column_names": [
         "董事会决议公告"
@@ -309,7 +309,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611301832218983",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796034907.371,
+      "sort_ts": 1796034907.286,
       "detail_anchor": "ann-AN202611301832218983",
       "detail_url": "#ann-AN202611301832218983",
       "detail_source": "页面内精排详情",
@@ -342,6 +342,8 @@
       "detail_anchor": "ann-AN202611301832209527",
       "detail_url": "#ann-AN202611301832209527",
       "detail_source": "页面内精排详情",
+      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202611301832209527_1.pdf?1796052832000.pdf",
+      "notice_eitime": "2026-11-30 15:33:45",
       "detail_title": "联赢激光:深圳市联赢激光股份有限公司关于召开2026年第三季度业绩说明会的公告",
       "detail_categories": "其他",
       "detail_focus": "业绩类事项，重点看收入、利润、毛利率、费用和非经常性损益变化。",
@@ -350,14 +352,14 @@
         "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
         "如属于公告事实变化，加入下一次投研复盘的关注清单。"
       ],
-      "detail_fetch_error": "Remote end closed connection without response"
+      "detail_fetch_error": ""
     },
     {
       "company": "东芯股份",
       "code": "688110",
       "art_code": "AN202611271832118381",
       "title": "东芯股份:东芯半导体股份有限公司章程(草案)(H股发行并上市后适用)",
-      "display_time": "2026-11-27 19:11:09:342",
+      "display_time": "2026-11-27 19:11:09:239",
       "notice_date": "2026-11-28 00:00:00",
       "column_names": [
         "其他",
@@ -366,7 +368,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611271832118381",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795777869.342,
+      "sort_ts": 1795777869.239,
       "detail_anchor": "ann-AN202611271832118381",
       "detail_url": "#ann-AN202611271832118381",
       "detail_source": "页面内精排详情",
@@ -385,7 +387,7 @@
       "code": "688110",
       "art_code": "AN202611271832118380",
       "title": "东芯股份:关于修订于H股发行并上市后适用的《公司章程(草案)》的公告",
-      "display_time": "2026-11-27 19:11:09:341",
+      "display_time": "2026-11-27 19:11:09:237",
       "notice_date": "2026-11-28 00:00:00",
       "column_names": [
         "公司章程修订",
@@ -394,7 +396,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611271832118380",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795777869.341,
+      "sort_ts": 1795777869.237,
       "detail_anchor": "ann-AN202611271832118380",
       "detail_url": "#ann-AN202611271832118380",
       "detail_source": "页面内精排详情",
@@ -413,7 +415,7 @@
       "code": "688110",
       "art_code": "AN202611271832118382",
       "title": "东芯股份:关于上海证监局行政监管措施决定书的整改报告",
-      "display_time": "2026-11-27 19:11:09:268",
+      "display_time": "2026-11-27 19:11:09:164",
       "notice_date": "2026-11-28 00:00:00",
       "column_names": [
         "整改报告"
@@ -421,7 +423,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611271832118382",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795777869.268,
+      "sort_ts": 1795777869.164,
       "detail_anchor": "ann-AN202611271832118382",
       "detail_url": "#ann-AN202611271832118382",
       "detail_source": "页面内精排详情",
@@ -440,7 +442,7 @@
       "code": "688110",
       "art_code": "AN202611251832036027",
       "title": "东芯股份:东芯半导体股份有限公司投资者关系活动记录表(2026年11月25日)",
-      "display_time": "2026-11-25 17:59:33:682",
+      "display_time": "2026-11-25 17:59:33:581",
       "notice_date": "2026-11-25 00:00:00",
       "column_names": [
         "调研活动"
@@ -448,7 +450,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611251832036027",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795600773.682,
+      "sort_ts": 1795600773.581,
       "detail_anchor": "ann-AN202611251832036027",
       "detail_url": "#ann-AN202611251832036027",
       "detail_source": "页面内精排详情",
@@ -467,7 +469,7 @@
       "code": "000725",
       "art_code": "AN202611231831941790",
       "title": "京东方Ａ:056-2026年11月20日投资者关系活动记录表",
-      "display_time": "2026-11-23 08:56:42:470",
+      "display_time": "2026-11-23 08:56:42:370",
       "notice_date": "2026-11-23 00:00:00",
       "column_names": [
         "调研活动"
@@ -475,7 +477,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611231831941790",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795395402.47,
+      "sort_ts": 1795395402.37,
       "detail_anchor": "ann-AN202611231831941790",
       "detail_url": "#ann-AN202611231831941790",
       "detail_source": "页面内精排详情",
@@ -494,7 +496,7 @@
       "code": "000725",
       "art_code": "AN202611201831896279",
       "title": "京东方Ａ:关于回购公司股份的进展公告",
-      "display_time": "2026-11-20 16:23:04:464",
+      "display_time": "2026-11-20 16:23:04:389",
       "notice_date": "2026-11-21 00:00:00",
       "column_names": [
         "回购进展情况"
@@ -502,7 +504,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611201831896279",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795162984.464,
+      "sort_ts": 1795162984.389,
       "detail_anchor": "ann-AN202611201831896279",
       "detail_url": "#ann-AN202611201831896279",
       "detail_source": "页面内精排详情",
@@ -549,7 +551,7 @@
       "code": "688981",
       "art_code": "AN202611171831790424",
       "title": "中芯国际:2026Q3投资者关系活动记录表",
-      "display_time": "2026-11-17 17:39:03:718",
+      "display_time": "2026-11-17 17:39:03:712",
       "notice_date": "2026-11-17 00:00:00",
       "column_names": [
         "调研活动"
@@ -557,7 +559,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611171831790424",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1794908343.718,
+      "sort_ts": 1794908343.712,
       "detail_anchor": "ann-AN202611171831790424",
       "detail_url": "#ann-AN202611171831790424",
       "detail_source": "页面内精排详情",
@@ -576,7 +578,7 @@
       "code": "688981",
       "art_code": "AN202611121831660506",
       "title": "中芯国际:港股公告:中芯国际截至2026年9月30日止三个月未经审核业绩公布",
-      "display_time": "2026-11-12 17:39:00:908",
+      "display_time": "2026-11-12 17:39:00:888",
       "notice_date": "2026-11-13 00:00:00",
       "column_names": [
         "其他"
@@ -584,7 +586,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611121831660506",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1794476340.908,
+      "sort_ts": 1794476340.888,
       "detail_anchor": "ann-AN202611121831660506",
       "detail_url": "#ann-AN202611121831660506",
       "detail_source": "页面内精排详情",
@@ -603,7 +605,7 @@
       "code": "688981",
       "art_code": "AN202611121831660505",
       "title": "中芯国际:中芯国际2026年第三季度报告",
-      "display_time": "2026-11-12 17:35:48:768",
+      "display_time": "2026-11-12 17:35:48:666",
       "notice_date": "2026-11-13 00:00:00",
       "column_names": [
         "三季度报告全文"
@@ -611,7 +613,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611121831660505",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1794476148.768,
+      "sort_ts": 1794476148.666,
       "detail_anchor": "ann-AN202611121831660505",
       "detail_url": "#ann-AN202611121831660505",
       "detail_source": "页面内精排详情",
@@ -630,7 +632,7 @@
       "code": "688981",
       "art_code": "AN202611121831660258",
       "title": "中芯国际:港股公告:翌日披露报表",
-      "display_time": "2026-11-12 17:27:51:826",
+      "display_time": "2026-11-12 17:27:51:721",
       "notice_date": "2026-11-13 00:00:00",
       "column_names": [
         "其他"
@@ -638,7 +640,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611121831660258",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1794475671.826,
+      "sort_ts": 1794475671.721,
       "detail_anchor": "ann-AN202611121831660258",
       "detail_url": "#ann-AN202611121831660258",
       "detail_source": "页面内精排详情",
@@ -815,6 +817,16 @@
   ],
   "company_news": [
     {
+      "company": "京东方A",
+      "title": "研究机构：京东方将于明年1月供应iPhone 18 OLED面板",
+      "display_time": "2026-12-01 09:33:00",
+      "source": "东方财富公司资讯",
+      "relevance": "关键词匹配",
+      "url": "http://finance.eastmoney.com/a/202612013943847952.html",
+      "fetch_error": false,
+      "sort_ts": 1796088780.0
+    },
+    {
       "company": "中兴通讯",
       "title": "新一代通信网撬开万亿产业新空间",
       "display_time": "2026-12-01 07:42:19",
@@ -823,6 +835,16 @@
       "url": "http://finance.eastmoney.com/a/202612013943523198.html",
       "fetch_error": false,
       "sort_ts": 1796082139.0
+    },
+    {
+      "company": "京东方A",
+      "title": "未来智造局｜氧化物技术成竞争新焦点：显示面板产业加速重构",
+      "display_time": "2026-12-01 00:00:00",
+      "source": "东方财富公司资讯",
+      "relevance": "关键词匹配",
+      "url": "http://finance.eastmoney.com/a/202612013943881067.html",
+      "fetch_error": false,
+      "sort_ts": 1796054400.0
     },
     {
       "company": "中芯国际",
@@ -895,16 +917,6 @@
       "sort_ts": 1795605660.0
     },
     {
-      "company": "京东方A",
-      "title": "最新消息抓取失败：'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
-      "display_time": "",
-      "source": "东方财富公司资讯",
-      "relevance": "抓取失败",
-      "url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewsBulletin/PageAjax?code=SZ000725",
-      "fetch_error": true,
-      "sort_ts": 0
-    },
-    {
       "company": "SpaceX",
       "title": "同花顺/东方财富暂无对应个股资讯页；该公司继续按官方、监管和政府来源跟踪。",
       "display_time": "",
@@ -916,7 +928,7 @@
     }
   ],
   "announcement_alert": {
-    "checked_at": "2026-12-01 11:20:43 CST",
+    "checked_at": "2026-12-01 11:25:58 CST",
     "first_run": false,
     "new_count": 0,
     "baseline_new_count": 0,
