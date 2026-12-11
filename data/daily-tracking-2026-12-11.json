@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "run_time": "2026-12-11 14:21:34 CST",
-  "run_clock": "14:21",
+  "run_time": "2026-12-11 14:26:57 CST",
+  "run_clock": "14:26",
   "companies": [
     {
       "name": "中芯国际",
@@ -16,7 +16,7 @@
       "name": "东芯股份",
       "codes": "688110",
       "track": "SLC NAND、NOR、DRAM、小容量存储、库存和价格周期。",
-      "announcement": "东芯股份:关于2023年限制性股票激励计划预留授予部分第三个归属期、2024年限制性股票激励计划预留授予部分第二个归属期归属结果暨股份上市公告(定向发行股份)｜2026-12-10 18:29:48:254",
+      "announcement": "东芯股份:关于2023年限制性股票激励计划预留授予部分第三个归属期、2024年限制性股票激励计划预留授予部分第二个归属期归属结果暨股份上市公告(定向发行股份)｜2026-12-10 18:29:48:252",
       "follow": "观察存储价格、客户导入、产品结构和费用率变化。",
       "announcement_link": "#ann-AN202612101832584426",
       "announcement_source": "页面内精排详情"
@@ -34,16 +34,16 @@
       "name": "中兴通讯",
       "codes": "000063 / 00763",
       "track": "通信设备、算力网络、服务器、运营商资本开支和海外合规。",
-      "announcement": "中兴通讯:关于认购紫金湛卢基金份额的公告｜2026-12-04 18:58:48:829",
+      "announcement": "中兴通讯:第十届董事会第三十八次会议决议公告｜2026-12-04 18:58:48:730",
       "follow": "继续跟踪运营商招标、AI 算力产品、毛利结构和海外监管。",
-      "announcement_link": "#ann-AN202612041832389945",
+      "announcement_link": "#ann-AN202612041832389951",
       "announcement_source": "页面内精排详情"
     },
     {
       "name": "联赢激光",
       "codes": "688518",
       "track": "锂电激光焊接、消费电子/半导体激光设备、订单和回款。",
-      "announcement": "联赢激光:投资者关系活动记录表2026年12月8日｜2026-12-09 15:33:09:775",
+      "announcement": "联赢激光:投资者关系活动记录表2026年12月8日｜2026-12-09 15:33:09:771",
       "follow": "观察新能源设备资本开支、订单兑现、应收账款和毛利修复。",
       "announcement_link": "#ann-AN202612091832515870",
       "announcement_source": "页面内精排详情"
@@ -183,7 +183,7 @@
       "code": "688110",
       "art_code": "AN202612101832584426",
       "title": "东芯股份:关于2023年限制性股票激励计划预留授予部分第三个归属期、2024年限制性股票激励计划预留授予部分第二个归属期归属结果暨股份上市公告(定向发行股份)",
-      "display_time": "2026-12-10 18:29:48:254",
+      "display_time": "2026-12-10 18:29:48:252",
       "notice_date": "2026-12-11 00:00:00",
       "column_names": [
         "限售股份上市流通",
@@ -192,12 +192,10 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202612101832584426",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796898588.254,
+      "sort_ts": 1796898588.252,
       "detail_anchor": "ann-AN202612101832584426",
       "detail_url": "#ann-AN202612101832584426",
       "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612101832584426_1.pdf?1796927561000.pdf",
-      "notice_eitime": "2026-12-10 18:30:15",
       "detail_title": "东芯股份:关于2023年限制性股票激励计划预留授予部分第三个归属期、2024年限制性股票激励计划预留授予部分第二个归属期归属结果暨股份上市公告(定向发行股份)",
       "detail_categories": "限售股份上市流通、股权激励进展公告",
       "detail_focus": "公告事实已记录，重点打开原文核验事项背景、金额、时间节点和是否需要后续跟进。",
@@ -206,14 +204,14 @@
         "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
         "如属于公告事实变化，加入下一次投研复盘的关注清单。"
       ],
-      "detail_fetch_error": ""
+      "detail_fetch_error": "Remote end closed connection without response"
     },
     {
       "company": "联赢激光",
       "code": "688518",
       "art_code": "AN202612091832515870",
       "title": "联赢激光:投资者关系活动记录表2026年12月8日",
-      "display_time": "2026-12-09 15:33:09:775",
+      "display_time": "2026-12-09 15:33:09:771",
       "notice_date": "2026-12-09 00:00:00",
       "column_names": [
         "调研活动"
@@ -221,12 +219,10 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202612091832515870",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796801589.775,
+      "sort_ts": 1796801589.771,
       "detail_anchor": "ann-AN202612091832515870",
       "detail_url": "#ann-AN202612091832515870",
       "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H22_AN202612091832515870_1.pdf?1796830368000.pdf",
-      "notice_eitime": "2026-12-09 15:32:22",
       "detail_title": "联赢激光:投资者关系活动记录表2026年12月8日",
       "detail_categories": "调研活动",
       "detail_focus": "投关沟通/调研记录，重点看管理层对行业、订单、价格、产能和经营节奏的回答。",
@@ -235,7 +231,7 @@
         "与上一期调研记录对比，判断公司表述是否发生变化。",
         "把可验证事实和管理层判断分开记录，避免把观点写成公告事实。"
       ],
-      "detail_fetch_error": ""
+      "detail_fetch_error": "Remote end closed connection without response"
     },
     {
       "company": "京东方A",
@@ -256,8 +252,6 @@
       "detail_anchor": "ann-AN202612081832482228",
       "detail_url": "#ann-AN202612081832482228",
       "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612081832482228_1.pdf?1796747416000.pdf",
-      "notice_eitime": "2026-12-08 16:30:06",
       "detail_title": "京东方Ａ:关于回购股份注销完成暨股份变动的公告",
       "detail_categories": "股本变动、回购进展情况、回购实施公告",
       "detail_focus": "股份回购相关事项，重点看回购金额、价格区间、进度和资金来源。",
@@ -266,7 +260,7 @@
         "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
         "如属于公告事实变化，加入下一次投研复盘的关注清单。"
       ],
-      "detail_fetch_error": ""
+      "detail_fetch_error": "Remote end closed connection without response"
     },
     {
       "company": "京东方A",
@@ -285,8 +279,6 @@
       "detail_anchor": "ann-AN202612071832451762",
       "detail_url": "#ann-AN202612071832451762",
       "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612071832451762_1.pdf?1796666446000.pdf",
-      "notice_eitime": "2026-12-07 18:00:30",
       "detail_title": "京东方Ａ:059-2026年12月7日投资者关系活动记录表",
       "detail_categories": "调研活动",
       "detail_focus": "投关沟通/调研记录，重点看管理层对行业、订单、价格、产能和经营节奏的回答。",
@@ -295,7 +287,7 @@
         "与上一期调研记录对比，判断公司表述是否发生变化。",
         "把可验证事实和管理层判断分开记录，避免把观点写成公告事实。"
       ],
-      "detail_fetch_error": ""
+      "detail_fetch_error": "Remote end closed connection without response"
     },
     {
       "company": "京东方A",
@@ -314,8 +306,6 @@
       "detail_anchor": "ann-AN202612071832433620",
       "detail_url": "#ann-AN202612071832433620",
       "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612071832433620_1.pdf?1796633264000.pdf",
-      "notice_eitime": "2026-12-07 08:47:29",
       "detail_title": "京东方Ａ:058-2026年12月4日投资者关系活动记录表",
       "detail_categories": "调研活动",
       "detail_focus": "投关沟通/调研记录，重点看管理层对行业、订单、价格、产能和经营节奏的回答。",
@@ -324,7 +314,7 @@
         "与上一期调研记录对比，判断公司表述是否发生变化。",
         "把可验证事实和管理层判断分开记录，避免把观点写成公告事实。"
       ],
-      "detail_fetch_error": ""
+      "detail_fetch_error": "Remote end closed connection without response"
     },
     {
       "company": "中芯国际",
@@ -343,11 +333,38 @@
       "detail_anchor": "ann-AN202612041832393192",
       "detail_url": "#ann-AN202612041832393192",
       "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612041832393192_1.pdf?1796417903000.pdf",
-      "notice_eitime": "2026-12-04 20:58:16",
       "detail_title": "中芯国际:港股公告:证券变动月报表",
       "detail_categories": "其他",
       "detail_focus": "公告事实已记录，重点打开原文核验事项背景、金额、时间节点和是否需要后续跟进。",
+      "detail_followups": [
+        "核验公告 PDF 原文，确认标题、披露时间、公告编号和附件是否一致。",
+        "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
+        "如属于公告事实变化，加入下一次投研复盘的关注清单。"
+      ],
+      "detail_fetch_error": "Remote end closed connection without response"
+    },
+    {
+      "company": "中兴通讯",
+      "code": "000063",
+      "art_code": "AN202612041832389951",
+      "title": "中兴通讯:第十届董事会第三十八次会议决议公告",
+      "display_time": "2026-12-04 18:58:48:730",
+      "notice_date": "2026-12-05 00:00:00",
+      "column_names": [
+        "董事会决议公告"
+      ],
+      "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202612041832389951",
+      "source": "东方财富公告中心",
+      "fetch_error": false,
+      "sort_ts": 1796381928.73,
+      "detail_anchor": "ann-AN202612041832389951",
+      "detail_url": "#ann-AN202612041832389951",
+      "detail_source": "页面内精排详情",
+      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612041832389951_1.pdf?1796428066000.pdf",
+      "notice_eitime": "2026-12-04 18:58:21",
+      "detail_title": "中兴通讯:第十届董事会第三十八次会议决议公告",
+      "detail_categories": "董事会决议公告",
+      "detail_focus": "公司治理/股东会决议事项，重点核对议案通过情况和是否影响资本运作。",
       "detail_followups": [
         "核验公告 PDF 原文，确认标题、披露时间、公告编号和附件是否一致。",
         "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
@@ -360,7 +377,7 @@
       "code": "000063",
       "art_code": "AN202612041832389945",
       "title": "中兴通讯:关于认购紫金湛卢基金份额的公告",
-      "display_time": "2026-12-04 18:58:48:829",
+      "display_time": "2026-12-04 18:58:48:729",
       "notice_date": "2026-12-05 00:00:00",
       "column_names": [
         "投资设立公司"
@@ -368,7 +385,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202612041832389945",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796381928.829,
+      "sort_ts": 1796381928.729,
       "detail_anchor": "ann-AN202612041832389945",
       "detail_url": "#ann-AN202612041832389945",
       "detail_source": "页面内精排详情",
@@ -377,35 +394,6 @@
       "detail_title": "中兴通讯:关于认购紫金湛卢基金份额的公告",
       "detail_categories": "投资设立公司",
       "detail_focus": "公告事实已记录，重点打开原文核验事项背景、金额、时间节点和是否需要后续跟进。",
-      "detail_followups": [
-        "核验公告 PDF 原文，确认标题、披露时间、公告编号和附件是否一致。",
-        "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
-        "如属于公告事实变化，加入下一次投研复盘的关注清单。"
-      ],
-      "detail_fetch_error": ""
-    },
-    {
-      "company": "中兴通讯",
-      "code": "000063",
-      "art_code": "AN202612041832389951",
-      "title": "中兴通讯:第十届董事会第三十八次会议决议公告",
-      "display_time": "2026-12-04 18:58:48:824",
-      "notice_date": "2026-12-05 00:00:00",
-      "column_names": [
-        "董事会决议公告"
-      ],
-      "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202612041832389951",
-      "source": "东方财富公告中心",
-      "fetch_error": false,
-      "sort_ts": 1796381928.824,
-      "detail_anchor": "ann-AN202612041832389951",
-      "detail_url": "#ann-AN202612041832389951",
-      "detail_source": "页面内精排详情",
-      "pdf_url": "https://pdf.dfcfw.com/pdf/H2_AN202612041832389951_1.pdf?1796428066000.pdf",
-      "notice_eitime": "2026-12-04 18:58:21",
-      "detail_title": "中兴通讯:第十届董事会第三十八次会议决议公告",
-      "detail_categories": "董事会决议公告",
-      "detail_focus": "公司治理/股东会决议事项，重点核对议案通过情况和是否影响资本运作。",
       "detail_followups": [
         "核验公告 PDF 原文，确认标题、披露时间、公告编号和附件是否一致。",
         "判断是否影响公司基本面、治理结构、资金安排或市场预期。",
@@ -447,7 +435,7 @@
       "code": "000063",
       "art_code": "AN202612021832305172",
       "title": "中兴通讯:关于按照《香港上市规则》公布2026年11月份证券变动月报表的公告",
-      "display_time": "2026-12-02 17:54:00:846",
+      "display_time": "2026-12-02 17:54:00:820",
       "notice_date": "2026-12-03 00:00:00",
       "column_names": [
         "其他"
@@ -455,7 +443,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202612021832305172",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796205240.846,
+      "sort_ts": 1796205240.82,
       "detail_anchor": "ann-AN202612021832305172",
       "detail_url": "#ann-AN202612021832305172",
       "detail_source": "页面内精排详情",
@@ -505,7 +493,7 @@
       "code": "688110",
       "art_code": "AN202611301832219577",
       "title": "东芯股份:关于向香港联合交易所有限公司递交H股发行并上市申请的公告",
-      "display_time": "2026-11-30 18:50:30:475",
+      "display_time": "2026-11-30 18:50:30:476",
       "notice_date": "2026-12-01 00:00:00",
       "column_names": [
         "其他"
@@ -513,7 +501,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611301832219577",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1796035830.475,
+      "sort_ts": 1796035830.476,
       "detail_anchor": "ann-AN202611301832219577",
       "detail_url": "#ann-AN202611301832219577",
       "detail_source": "页面内精排详情",
@@ -593,7 +581,7 @@
       "code": "688110",
       "art_code": "AN202611271832118381",
       "title": "东芯股份:东芯半导体股份有限公司章程(草案)(H股发行并上市后适用)",
-      "display_time": "2026-11-27 19:11:09:239",
+      "display_time": "2026-11-27 19:11:09:240",
       "notice_date": "2026-11-28 00:00:00",
       "column_names": [
         "其他",
@@ -602,7 +590,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611271832118381",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795777869.239,
+      "sort_ts": 1795777869.24,
       "detail_anchor": "ann-AN202611271832118381",
       "detail_url": "#ann-AN202611271832118381",
       "detail_source": "页面内精排详情",
@@ -623,7 +611,7 @@
       "code": "688110",
       "art_code": "AN202611271832118380",
       "title": "东芯股份:关于修订于H股发行并上市后适用的《公司章程(草案)》的公告",
-      "display_time": "2026-11-27 19:11:09:237",
+      "display_time": "2026-11-27 19:11:09:238",
       "notice_date": "2026-11-28 00:00:00",
       "column_names": [
         "公司章程修订",
@@ -632,7 +620,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611271832118380",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795777869.237,
+      "sort_ts": 1795777869.238,
       "detail_anchor": "ann-AN202611271832118380",
       "detail_url": "#ann-AN202611271832118380",
       "detail_source": "页面内精排详情",
@@ -653,7 +641,7 @@
       "code": "688110",
       "art_code": "AN202611271832118382",
       "title": "东芯股份:关于上海证监局行政监管措施决定书的整改报告",
-      "display_time": "2026-11-27 19:11:09:164",
+      "display_time": "2026-11-27 19:11:09:165",
       "notice_date": "2026-11-28 00:00:00",
       "column_names": [
         "整改报告"
@@ -661,7 +649,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611271832118382",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1795777869.164,
+      "sort_ts": 1795777869.165,
       "detail_anchor": "ann-AN202611271832118382",
       "detail_url": "#ann-AN202611271832118382",
       "detail_source": "页面内精排详情",
@@ -682,7 +670,7 @@
       "code": "000063",
       "art_code": "AN202611181831830669",
       "title": "中兴通讯:中兴通讯股份有限公司2026年面向专业投资者公开发行科技创新可续期公司债券(第一期)在深圳证券交易所上市的公告",
-      "display_time": "2026-11-18 17:24:36:768",
+      "display_time": "2026-11-18 17:24:36:636",
       "notice_date": "2026-11-18 00:00:00",
       "column_names": [
         "其他",
@@ -691,7 +679,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611181831830669",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1794993876.768,
+      "sort_ts": 1794993876.636,
       "detail_anchor": "ann-AN202611181831830669",
       "detail_url": "#ann-AN202611181831830669",
       "detail_source": "页面内精排详情",
@@ -785,7 +773,7 @@
       "code": "000063",
       "art_code": "AN202611091831555141",
       "title": "中兴通讯:中兴通讯股份有限公司2026年面向专业投资者公开发行科技创新可续期公司债券(第一期)发行结果公告",
-      "display_time": "2026-11-09 17:18:45:477",
+      "display_time": "2026-11-09 17:18:45:374",
       "notice_date": "2026-11-09 00:00:00",
       "column_names": [
         "其他",
@@ -794,14 +782,14 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611091831555141",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1794215925.477
+      "sort_ts": 1794215925.374
     },
     {
       "company": "联赢激光",
       "code": "688518",
       "art_code": "AN202611031831375601",
       "title": "联赢激光:投资者关系活动记录表2026年11月2日",
-      "display_time": "2026-11-03 18:08:42:611",
+      "display_time": "2026-11-03 18:08:42:608",
       "notice_date": "2026-11-03 00:00:00",
       "column_names": [
         "调研活动"
@@ -809,7 +797,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202611031831375601",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1793700522.611
+      "sort_ts": 1793700522.608
     },
     {
       "company": "联赢激光",
@@ -831,7 +819,7 @@
       "code": "688518",
       "art_code": "AN202610201830719277",
       "title": "联赢激光:投资者关系活动记录表2026年10月19日",
-      "display_time": "2026-10-20 16:59:03:826",
+      "display_time": "2026-10-20 16:59:03:748",
       "notice_date": "2026-10-20 00:00:00",
       "column_names": [
         "调研活动"
@@ -839,7 +827,7 @@
       "content_url": "https://np-cnotice-stock.eastmoney.com/api/content/ann?client_source=web&art_code=AN202610201830719277",
       "source": "东方财富公告中心",
       "fetch_error": false,
-      "sort_ts": 1792486743.826
+      "sort_ts": 1792486743.748
     }
   ],
   "company_news": [
@@ -904,6 +892,16 @@
       "sort_ts": 1796902620.0
     },
     {
+      "company": "京东方A",
+      "title": "上游成本涨下游需求降 谁来扛住面板涨价压力？",
+      "display_time": "2026-12-10 17:47:57",
+      "source": "东方财富公司资讯",
+      "relevance": "关键词匹配",
+      "url": "https://finance.eastmoney.com/a/202612103952406792.html",
+      "fetch_error": false,
+      "sort_ts": 1796896077.0
+    },
+    {
       "company": "联赢激光",
       "title": "12家激光公司8家利润三位数：AI给激光设备加把火",
       "display_time": "2026-12-09 15:53:31",
@@ -925,13 +923,13 @@
     },
     {
       "company": "京东方A",
-      "title": "最新消息抓取失败：'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte",
-      "display_time": "",
+      "title": "主动ETF减持海油发展、京东方A、中国中冶",
+      "display_time": "2026-12-09 09:15:00",
       "source": "东方财富公司资讯",
-      "relevance": "抓取失败",
-      "url": "https://emweb.securities.eastmoney.com/PC_HSF10/NewsBulletin/PageAjax?code=SZ000725",
-      "fetch_error": true,
-      "sort_ts": 0
+      "relevance": "关键词匹配",
+      "url": "https://finance.eastmoney.com/a/202612093950939179.html",
+      "fetch_error": false,
+      "sort_ts": 1796778900.0
     },
     {
       "company": "SpaceX",
@@ -945,7 +943,7 @@
     }
   ],
   "announcement_alert": {
-    "checked_at": "2026-12-11 14:21:34 CST",
+    "checked_at": "2026-12-11 14:26:57 CST",
     "first_run": false,
     "new_count": 0,
     "baseline_new_count": 0,
